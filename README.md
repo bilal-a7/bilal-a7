@@ -46,12 +46,6 @@ Runs on a laptop with no OpenAI API key.
 
 I built this with an AI-assisted / agentic workflow: I define the requirements and behaviour, review the implementation, run it, investigate problems and change what breaks. I am still deepening my understanding of the internals. The repo is a working example of building and integrating an AI system, not only studying the concepts.
 
-### Finance dashboard — Chatsworth Bakehouse
-
-A browser finance dashboard for Chatsworth Bakehouse, a local bakery with two shops in Anerley. Revenue, expenses, margins, product performance, weekday trends, shop-level and period filters. The prototype uses a sample ledger, not a live till feed.
-
-This was practice taking a real business requirement and turning it into a working app, with the same AI-assisted workflow: requirements, review, test, fix.
-
 ## Technical skills
 
 **AI & ML (building / learning):** AI agents, LLMs, prompt engineering, AI automation, retrieval-augmented generation (currently learning), machine learning
