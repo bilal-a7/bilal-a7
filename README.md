@@ -1,6 +1,6 @@
 # Hi, I'm Bilal Abdullahi
 
-London, United Kingdom  
+🇬🇧 London, United Kingdom  
 Computer Science student at [Kingston University](https://www.kingston.ac.uk/) (BSc, 2025–2028)  
 Aspiring AI engineer · AI agents · machine learning · software engineering
 
